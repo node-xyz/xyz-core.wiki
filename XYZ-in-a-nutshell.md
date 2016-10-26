@@ -32,7 +32,7 @@ Now, let's dive into one this red circles (aka XYZ-core module) and see what it 
 
 XYZ-core is designed in a layer based architecture, very similar to how the network that you are using to view this wiki page is functioning. 
 
-~[](https://raw.githubusercontent.com/node-xyz/xyz-core/master/media/closeup.png)
+![](https://raw.githubusercontent.com/node-xyz/xyz-core/master/media/closeup.png)
 
 
 #### Service Repository Layer
