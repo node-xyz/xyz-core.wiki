@@ -8,7 +8,7 @@ The following sections describes some of the philosophy behind XYZ, what are its
 
 ## The Big Picture 
 
-_XYZ should be able to wrap **any Node Process**, without having any effect on the ongoing main process, giving it the ability to **communicate with other Node processes having the same wrapper**._ This is the minimal idealogical concept behind XYZ. That is to say, an individual service in a microservice based system would probably have several incoming open ports, allowing foreign _**services**_ (not clients necessarily) to request data/computation, but, it would be totally independent of that process's main function. a process should be able to run an standalone backend/API, meanwhile being connected to the global xyz system offering an entirely different functionality (although this is not preferred according to the microservice architecture)
+_XYZ should be able to wrap **any Node Process**, without having any effect on the ongoing main process, giving it the ability to **communicate with other Node processes having the same wrapper**._ This is the minimal idealogical concept behind XYZ. That is to say, an individual service in a microservice based system would probably have several incoming open ports, allowing foreign _**services**_ (not clients necessarily) to request data/computation, but, it would be totally independent of that process's main function. a process should be able to run a standalone backend/API, meanwhile being connected to the global xyz system offering an entirely different functionality (although this is not preferred according to the microservice architecture)
 
 ![](https://raw.githubusercontent.com/node-xyz/xyz-core/master/media/simple.png)
 
