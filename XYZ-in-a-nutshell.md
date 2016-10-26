@@ -10,13 +10,13 @@ The following sections describes some of the philosophy behind XYZ, what are its
 
 _XYZ should be able to wrap **any Node Process**, without having any effect on the ongoing main process, giving it the ability to **communicate with other Node processes having the same wrapper**._ This is the minimal idealogical concept behind XYZ. That is to say, an individual service in a microservice based system would probably have several incoming open perts, allowing foreign _**services**_ (not clients necessarily) to request data/computation, but, it would be totally independent of that process's main process. a process should be able to run an standalone backend/API, meanwhile being connected to the global xyz system offering an entirely different functionality (although this is not preferred according to the microservice architecture)
 
-![](https://github.com/node-xyz/xyz-core/media/Screen%20Shot%202016-10-24%20at%2011.19.21%20PM.png)
+![](https://raw.githubusercontent.com/node-xyz/xyz-core/master/media/simple.png)
 
 ## The Bigger Picture 
 
-Let's step back for a moment and see how this would look like an a bigger scenario. 
+Let's step back for a moment and see how this would look like in a bigger scenario. 
 
-![](https://github.com/node-xyz/xyz-core/blob/master/media/Screen%20Shot%202016-10-26%20at%202.26.49%20PM.png)
+![](https://raw.githubusercontent.com/node-xyz/xyz-core/master/media/big.png)
 
 Indeed, a moderated system to manage all of the nodes in a large scale system is something worth having. An important note is that XYZ does not intend to do anything regarding the user, end-user to be more specific. Our users are developers and XYZ serves developers. In other words, APIs exposed by XYZ infrastructure are designed for communication between servers, not clients and servers.
 
@@ -31,6 +31,8 @@ Now, let's dive into one this red circles (aka XYZ-core module) and see what it 
 ### Architecture 
 
 XYZ-core is designed in a layer based architecture, very similar to how the network that you are using to view this wiki page is functioning. 
+
+~[](https://raw.githubusercontent.com/node-xyz/xyz-core/master/media/closeup.png)
 
 
 #### Service Repository Layer
@@ -101,6 +103,10 @@ Other concepts which are not yet implemented:
   - authentication should be embedded inside configurable environments, so that the developer can use any arbitrary authentication method. 
   - although not recommended, nodes should be able to have various configurations. 
   - a sophisticated bootstrap function should make most of these details transparent to the developer. 
+
+Summery: 
+
+![](https://raw.githubusercontent.com/node-xyz/xyz-core/master/media/mw.png)
 
 ## Why XYZ? 
 
