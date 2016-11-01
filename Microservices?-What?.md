@@ -12,6 +12,8 @@ The basis of MS is based as on being against **monolithic application**. That is
 
 What you probably already do is very encouraging and admirable, but, the thing about MS is that it is not only concerned about an application's file/module structure. If fact, it also suggest a **_Distributed deployment_** scheme for these tiny modules. Why is this useful, you might ask: 
 
+![](https://s12.postimg.org/uefc4sbnx/ms_split.png)
+
 1. It eliminates the problems of _**large-scale** monolithic applications_. We all know how frustrating and nasty it could go. A big team working on a single (even bigger) code base is a time-bomb. Soon or late, something is going to go horribly wrong. 
 
 2. On the Other hand, we can split our one tiny module, into sub-services (aka microservices). by sub-service, we mean **_truly independent modules that only communicate with each other over a messaging protocol_** (HTTP etc.). This by itself is a great benefit for big organizations maintaining large scale applications. Henceforth, each module can be **developed independently**, **tested** and **deployed** independently. 
