@@ -1,4 +1,4 @@
-## An abstract list of aims in node-xyz-core
+## An abstract list of aims in node-xyz
 
 - MVP features (until Jan. 2016)
   - [x] Basic message communication over HTTP 
