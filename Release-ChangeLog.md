@@ -5,3 +5,5 @@
   - `xyzport`is no longer valid and all configurations will follow the same pattern of `--xyz[foo.bar]`. This requires an update in the doc 
 
   - importing modules accept both a name and a `require()`-ed module instance. 
+
+  - The term `node` as replaced microservice inside the code. 
