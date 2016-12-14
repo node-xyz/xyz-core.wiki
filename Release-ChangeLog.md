@@ -3,3 +3,5 @@
   - each foreign microservice should now be a string. overall, no ip port indication has remained in the object format, except for the `ip`, `port` keys in systemConf. This requires an update in seed nodes of the doc.
 
   - `xyzport`is no longer valid and all configurations will follow the same pattern of `--xyz[foo.bar]`. This requires an update in the doc 
+
+  - importing modules accept both a name and a `require()`-ed module instance. 
