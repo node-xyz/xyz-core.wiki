@@ -7,3 +7,7 @@
   - importing modules accept both a name and a `require()`-ed module instance. 
 
   - The term `node` as replaced microservice inside the code. 
+
+  - xyz bootstrap functions are entirely new 
+
+  - xyz events are entirely new (although they're really nothing special)
