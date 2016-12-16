@@ -11,3 +11,12 @@
   - xyz bootstrap functions are entirely new 
 
   - xyz events are entirely new (although they're really nothing special)
+
+  - ping variables are no longer required as config, hence no longer stored in `Constants`. Ping is now implemented as a bootstrap function 
+
+  - the `xyz core` module now contains an object containing 
+    - logger 
+    - XYZ core constructor 
+    - CONFIG 
+    - Util 
+    - LogUtil (sparse)
