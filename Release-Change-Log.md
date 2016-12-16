@@ -14,6 +14,8 @@
 
   - ping variables are no longer required as config, hence no longer stored in `Constants`. Ping is now implemented as a bootstrap function 
 
+  - send strategy can now be set ***per-call*** using a new parameter.
+
   - the `xyz core` module now contains an object containing 
     - logger 
     - XYZ core constructor 
