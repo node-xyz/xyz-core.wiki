@@ -1,24 +1,28 @@
 #### Version 0.1.0
 
-  - each foreign microservice should now be a string. overall, no ip port indication has remained in the object format, except for the `ip`, `port` keys in systemConf. This requires an update in seed nodes of the doc.
+  - [ ] each foreign microservice should now be a string. overall, no IP port indication has remained in the object format, except for the `ip`, `port` keys in systemConf. This requires an update in seed nodes of the doc.
 
-  - `xyzport`is no longer valid and all configurations will follow the same pattern of `--xyz[foo.bar]`. This requires an update in the doc 
+  - [ ]`xyzport`is no longer valid and all configurations will follow the same pattern of `--xyz[foo.bar]`. This requires an update in the doc 
 
-  - importing modules accept both a name and a `require()`-ed module instance. 
+  - [ ] importing modules accept both a name and a `require()`-ed module instance. 
 
-  - The term `node` as replaced microservice inside the code. 
+  - [ ] The term `node` as replaced microservice inside the code. 
 
-  - xyz bootstrap functions are entirely new 
+  - [ ] xyz bootstrap functions are entirely new 
 
-  - xyz events are entirely new (although they're really nothing special)
+  - [ ] xyz events are entirely new (although they're really nothing special)
 
-  - ping variables are no longer required as config, hence no longer stored in `Constants`. Ping is now implemented as a bootstrap function 
+  - [ ] ping variables are no longer required as config, hence no longer stored in `Constants`. Ping is now implemented as a bootstrap function.
 
-  - send strategy can now be set ***per-call*** using a new parameter.
+  - [ ] send strategy can now be set ***per-call*** using a new parameter.
 
-  - the `xyz core` module now contains an object containing 
+  - [ ] the `xyz core` module now contains an object containing 
     - logger 
     - XYZ core constructor 
     - CONFIG 
     - Util 
     - LogUtil (sparse)
+  - [] xyz dependencies : 
+    - send to all 
+    - ping bootstrapper 
+      this also means a new key named `defalutBootstrap` is added to selfConf
