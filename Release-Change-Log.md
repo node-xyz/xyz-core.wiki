@@ -22,7 +22,8 @@
     - CONFIG 
     - Util 
     - LogUtil (sparse)
-  - [] xyz dependencies : 
+  - xyz module will now only return the xyz clas. hence, xyz object is injected into each middleware and each bootstrap function 
+  - [ ] xyz dependencies : 
     - send to all 
     - ping bootstrapper 
       this also means a new key named `defalutBootstrap` is added to selfConf
