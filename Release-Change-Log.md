@@ -1,16 +1,17 @@
 #### Version 0.1.0
 
-  - [ ] each foreign microservice should now be a string. overall, no IP port indication has remained in the object format, except for the `ip`, `port` keys in systemConf. This requires an update in seed nodes of the doc.
+  - [x] each foreign microservice should now be a string. overall, no IP port indication has remained in the object format, except for the `ip`, `port` keys in systemConf. This requires an update in seed nodes of the doc.
 
-  - [ ]`xyzport`is no longer valid and all configurations will follow the same pattern of `--xyz[foo.bar]`. This requires an update in the doc 
+  - [x] `xyzport`is no longer valid and all configurations will follow the same pattern of `--xyz[foo.bar]`. This requires an update in the doc 
 
-  - [ ] importing modules accept both a name and a `require()`-ed module instance. 
-
-  - [ ] The term `node` as replaced microservice inside the code. 
+  - [x] importing modules accept both a name and a `require()`-ed module instance.  
+  - [x] The term `node` as replaced microservice inside the code. 
 
   - [ ] xyz bootstrap functions are entirely new 
+     - requires a new page
 
   - [ ] xyz events are entirely new (although they're really nothing special)
+     - requires a new page
 
   - [ ] ping variables are no longer required as config, hence no longer stored in `Constants`. Ping is now implemented as a bootstrap function.
 
