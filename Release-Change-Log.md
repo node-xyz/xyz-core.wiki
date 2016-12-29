@@ -28,3 +28,7 @@
     - send to all 
     - ping bootstrapper 
       this also means a new key named `defalutBootstrap` is added to selfConf
+
+
+#### Version 0.2.0
+    - [ ] Call interface has been changed to options object [MAJOR UPDATE]
