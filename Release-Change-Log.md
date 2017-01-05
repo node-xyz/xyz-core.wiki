@@ -15,7 +15,8 @@
 
   - [ ] ping variables are no longer required as config, hence no longer stored in `Constants`. Ping is now implemented as a bootstrap function.
 
-  - [ ] send strategy can now be set ***per-call*** using a new parameter.
+  - [x] send strategy can now be set ***per-call*** using a new parameter.
+      - DEPRECATED. refer to v 0.2.0 change logs
 
   - [ ] the `xyz core` module now contains an object containing 
     - logger 
@@ -31,4 +32,9 @@
 
 
 #### Version 0.2.0
+
     - [ ] Call interface has been changed to options object [MAJOR UPDATE]
+
+    - [ ] new `--xyz-cli.enable` and `--xyz.cli.stdio` keys in selfConf
+
+    - [ ] service middlewares now take fewer arguments
