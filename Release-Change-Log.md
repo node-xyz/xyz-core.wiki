@@ -33,8 +33,14 @@
 
 #### Version 0.2.0
 
-    - [ ] Call interface has been changed to options object [MAJOR UPDATE]
+    - [x] Call interface has been changed to options object [MAJOR UPDATE]
 
-    - [ ] new `--xyz-cli.enable` and `--xyz.cli.stdio` keys in selfConf
+    - [x] new `--xyz-cli.enable` and `--xyz.cli.stdio` keys in selfConf
 
-    - [ ] service middlewares now take fewer arguments
+    - [x] service middlewares now take fewer arguments
+
+#### Version 0.4.0 
+
+  - [ ] new key in `transportLayer.call()` will indicate the route. 
+  - [ ] the `xyz.middleware()` has changed. 
+
