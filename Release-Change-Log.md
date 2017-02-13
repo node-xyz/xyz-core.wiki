@@ -43,4 +43,4 @@
 
   - [ ] new key in `transportLayer.call()` will indicate the route. 
   - [ ] the `xyz.middleware()` has changed. 
-
+  - [ ] resp.send() is no longer valid. the `resp` in `.register()` is now a pure node `ServerResponse` object. a new key named `resp.jsonify()` is added and recommended.
