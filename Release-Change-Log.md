@@ -39,7 +39,7 @@
 
     - [x] service middlewares now take fewer arguments
 
-#### Version 0.4.0 
+#### Version 0.5.0 
 
   - [ ] new key in `transportLayer.call()` will indicate the route. 
   - [ ] new key in `transportLayer.call()` will indicate the redirect. 
@@ -48,3 +48,4 @@
 
   - [ ] the process of adding middlewares has changed
   - [ ] `port` key in `selfConf` is replaced with `transport: []`
+  - [ ] allowJoin and /join are deprecated. seed node is there
