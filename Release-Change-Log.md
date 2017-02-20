@@ -49,3 +49,4 @@
   - [ ] the process of adding middlewares has changed
   - [ ] `port` key in `selfConf` is replaced with `transport: []`
   - [ ] allowJoin and /join are deprecated. seed node is there
+  - [ ] `--xys-` instead of `--xyz-` is a backdoor
