@@ -42,5 +42,9 @@
 #### Version 0.4.0 
 
   - [ ] new key in `transportLayer.call()` will indicate the route. 
+  - [ ] new key in `transportLayer.call()` will indicate the redirect. 
   - [ ] the `xyz.middleware()` has changed. 
   - [ ] resp.send() is no longer valid. the `resp` in `.register()` is now a pure node `ServerResponse` object. a new key named `resp.jsonify()` is added and recommended.
+
+  - [ ] the process of adding middlewares has changed
+  - [ ] `port` key in `selfConf` is replaced with `transport: []`
