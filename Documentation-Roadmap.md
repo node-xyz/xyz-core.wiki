@@ -4,6 +4,7 @@
 
   - [ ] 5 step getting started tutorial 
   - [ ] n step advance tutorial 
+  - neat API-DOC
   - [ ] README
     - [ ] badges  
       - [x] travis ci build
