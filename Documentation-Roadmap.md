@@ -18,6 +18,7 @@
     - [ ] Configuration
     - [ ] Server Factory
     - [ ] Service Invocation and events
+    - [ ] Bootstrap functions as a best practice
   - [ ] Document Plugins and additional Repositories 
     - [ ] xyz-cli
     - [ ] xyz.monitor.bootstrap
