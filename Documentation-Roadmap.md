@@ -22,6 +22,7 @@
     - [ ] Bootstrap functions as a best practice
   - [ ] Document Plugins and additional Repositories 
     - [ ] xyz-cli
+      - [ ] writing a testcase
     - [ ] xyz.monitor.bootstrap
     - [ ] xyz.ping.stochastic
     - [ ] xyz.ping.swim
