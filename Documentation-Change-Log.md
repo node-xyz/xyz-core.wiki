@@ -39,14 +39,18 @@
 
     - [x] service middlewares now take fewer arguments
 
-#### Version 0.5.0 
+#### Version 0.4.0 
 
   - [ ] new key in `transportLayer.call()` will indicate the route. 
   - [ ] new key in `transportLayer.call()` will indicate the redirect. 
   - [ ] the `xyz.middleware()` has changed. 
   - [ ] resp.send() is no longer valid. the `resp` in `.register()` is now a pure node `ServerResponse` object. a new key named `resp.jsonify()` is added and recommended.
 
-  - [ ] the process of adding middlewares has changed
-  - [ ] `port` key in `selfConf` is replaced with `transport: []`
-  - [ ] allowJoin and /join are deprecated. seed node is there
-  - [ ] `--xys-` instead of `--xyz-` is a backdoor
+  - the process of adding middlewares has changed
+  - `port` key in `selfConf` is replaced with `transport: []`
+  - allowJoin and /join are deprecated. seed node is there
+  - `--xys-` instead of `--xyz-` is a backdoor
+  - All middlewares will now use a similar `param` object.
+  - `xyzPayload` added to all messages #46
+
+### Version 0.5.0
