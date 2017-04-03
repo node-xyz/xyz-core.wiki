@@ -3,25 +3,25 @@ Current version : [![npm version](https://badge.fury.io/js/xyz-core.svg)](https:
 
 #### Version 0.1.0
 
-  - [x] each foreign microservice should now be a string. overall, no IP port indication has remained in the object format, except for the `ip`, `port` keys in systemConf. This requires an update in seed nodes of the doc.
+  - each foreign microservice should now be a string. overall, no IP port indication has remained in the object format, except for the `ip`, `port` keys in systemConf. This requires an update in seed nodes of the doc.
 
-  - [x] `xyzport`is no longer valid and all configurations will follow the same pattern of `--xyz[foo.bar]`. This requires an update in the doc 
+  - `xyzport`is no longer valid and all configurations will follow the same pattern of `--xyz[foo.bar]`. This requires an update in the doc 
 
-  - [x] importing modules accept both a name and a `require()`-ed module instance.  
-  - [x] The term `node` as replaced microservice inside the code. 
+  - importing modules accept both a name and a `require()`-ed module instance.  
+  - The term `node` as replaced microservice inside the code. 
 
-  - [x] xyz bootstrap functions are entirely new 
+  - xyz bootstrap functions are entirely new 
      - requires a new page
 
-  - [x] xyz events are entirely new (although they're really nothing special)
+  - xyz events are entirely new (although they're really nothing special)
      - requires a new page
 
-  - [x] ping variables are no longer required as config, hence no longer stored in `Constants`. Ping is now implemented as a bootstrap function.
+  - ping variables are no longer required as config, hence no longer stored in `Constants`. Ping is now implemented as a bootstrap function.
 
-  - [x] send strategy can now be set ***per-call*** using a new parameter.
+  - send strategy can now be set ***per-call*** using a new parameter.
       - DEPRECATED. refer to v 0.2.0 change logs
 
-  - [x] the xyz-core module now contains an object containing 
+  - the xyz-core module now contains an object containing 
     - logger 
     - XYZ core constructor 
     - CONFIG 
@@ -29,7 +29,7 @@ Current version : [![npm version](https://badge.fury.io/js/xyz-core.svg)](https:
     - LogUtil (sparse)
 
   - xyz module will now only return the xyz class. hence, xyz object is injected into each middleware and each bootstrap function 
-  - [x] xyz dependencies : 
+  - xyz dependencies : 
     - send to all 
     - ping bootstrapper 
       this also means a new key named `defalutBootstrap` is added to selfConf
@@ -37,16 +37,16 @@ Current version : [![npm version](https://badge.fury.io/js/xyz-core.svg)](https:
 
 #### Version 0.2.0
 
-    - [x] Call interface has been changed to options object [MAJOR UPDATE]
-    - [x] new `--xyz-cli.enable` and `--xyz.cli.stdio` keys in selfConf
-    - [x] service middlewares now take fewer arguments
+    -  Call interface has been changed to options object [MAJOR UPDATE]
+    -  new `--xyz-cli.enable` and `--xyz.cli.stdio` keys in selfConf
+    -  service middlewares now take fewer arguments
 
 #### Version 0.4.0 
 
-  - [x] new key in `transportLayer.call()` will indicate the route. 
-  - [x] new key in `transportLayer.call()` will indicate the redirect. 
-  - [x] the `xyz.middleware()` has changed. 
-  - [x] resp.send() is no longer valid. the `resp` in `.register()` is now a pure node `ServerResponse` object. a new key named `resp.jsonify()` is added and recommended.
+  - new key in `transportLayer.call()` will indicate the route. 
+  - new key in `transportLayer.call()` will indicate the redirect. 
+  - the `xyz.middleware()` has changed. 
+  - resp.send() is no longer valid. the `resp` in `.register()` is now a pure node `ServerResponse` object. a new key named `resp.jsonify()` is added and recommended.
 
   - the process of adding middlewares has changed
   - `port` key in `selfConf` is replaced with `transport: []`
