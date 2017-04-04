@@ -1,4 +1,15 @@
-Current version : [![npm version](https://badge.fury.io/js/xyz-core.svg)](https://badge.fury.io/js/xyz-core)
+## Current versions
+
+- xyz-core [![npm version](https://badge.fury.io/js/xyz-core.svg)](https://badge.fury.io/js/xyz-core)
+- xyz-cli [![npm version](https://badge.fury.io/js/xyz-core.svg)](https://badge.fury.io/js/xyz-cli)
+- xyz.ping.swim.bootstrap [![npm version](https://badge.fury.io/js/xyz-core.svg)](https://badge.fury.io/js/xyz.ping.swim.bootstrap)
+- xyz.monitor.basic.bootstrap [![npm version](https://badge.fury.io/js/xyz-core.svg)](https://badge.fury.io/js/xyz-cli)
+- xyz-cli [![npm version](https://badge.fury.io/js/xyz-core.svg)](https://badge.fury.io/js/xyz.monitor.basic.bootstrap)
+- xyz.send.round.robin [![npm version](https://badge.fury.io/js/xyz.send.round.robin.svg)](https://badge.fury.io/js/xyz.send.round.robin)
+- xyz.ping.stochastic.bootstrap [![npm version](https://badge.fury.io/js/xyz.ping.stochastic.bootstrap.svg)](https://badge.fury.io/js/xyz.ping.stochastic.bootstrap)
+- xyz.iron.man.bootstrap [![npm version](https://badge.fury.io/js/xyz-core.svg)](https://badge.fury.io/js/xyz.iron.man.bootstrap)
+- xyz.rsmq.single.bootstrap [![npm version](https://badge.fury.io/js/xyz-core.svg)](https://badge.fury.io/js/xyz.rsmq.single.bootstrap)
+
 
 
 #### Version 0.1.0
