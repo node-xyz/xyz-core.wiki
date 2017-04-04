@@ -67,10 +67,10 @@ Current version : [![npm version](https://badge.fury.io/js/xyz-core.svg)](https:
   - [ ] TCP Transport layer (Debatable. TCP does not make that much sense for messaging. perhaps another cool protocol more appropriate?) https://github.com/node-xyz/xyz-core/issues/31
 
 ### Version 0.7.0
-
-  - [ ] Support lower versions of node. Requires a build tool: https://github.com/node-xyz/xyz-core/issues/28
+  - [ ] Protobuf Plugin
 
 ### Version 0.8.0
+  - [ ] Support lower versions of node. Requires a build tool: https://github.com/node-xyz/xyz-core/issues/28
 
 ### Version 0.9.0
 
