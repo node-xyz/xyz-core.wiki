@@ -4,7 +4,7 @@
   * [Configuration](https://github.com/node-xyz/xyz-core/wiki/Configurability)
 * Development 
   * [Documentation Changelog](https://github.com/node-xyz/xyz-core/wiki/Documentation-Change-Log)
-  * [Documentation Roadmap](https://github.com/node-xyz/xyz-core/wiki/Documentation-Roadmap)
+  * [Roadmap](https://github.com/node-xyz/xyz-core/wiki/Roadmap)
 
 * Archive
   * [Checklist](https://github.com/node-xyz/xyz-core/wiki/Checklist)
