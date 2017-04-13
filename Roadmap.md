@@ -89,6 +89,7 @@
 #### Debatable Ideas for V1: 
   - Switch to typescript.
   - Promise-Based API for `.call()` instead of callback (very likely to happen)
+  - Test suite scaffolding with xyz-cli
 
 
   
