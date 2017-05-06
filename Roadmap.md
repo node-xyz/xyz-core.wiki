@@ -68,11 +68,11 @@
   - `removeRoute` / `removeServer` methods added: https://github.com/node-xyz/xyz-core/issues/44
 
 ### Version 0.5.0
-  - [ ] RabbitMQ Plugin
+  - [x] Switch to typescript.
   - [ ] Improve and revise path handling. Must include https://github.com/node-xyz/xyz-core/issues/45
 
 ### Version 0.6.0
-  
+  - [ ] 
   - [ ] https://github.com/node-xyz/xyz-core/issues/43
   - [ ] TCP Transport layer (Debatable. TCP does not make that much sense for messaging. perhaps another cool protocol more appropriate?) https://github.com/node-xyz/xyz-core/issues/31
 
@@ -87,7 +87,6 @@
 ### Version 1.0.0
 
 #### Debatable Ideas for V1: 
-  - Switch to typescript.
   - Promise-Based API for `.call()` instead of callback (very likely to happen)
   - Test suite scaffolding with xyz-cli
 
