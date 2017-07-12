@@ -69,7 +69,7 @@
 
 ### Version 0.5.0
   - [x] Switch to typescript.
-  - [ ] Improve and revise path handling. Must include https://github.com/node-xyz/xyz-core/issues/45
+  - [ ] Improve and revise path handling. Must include https://github.com/node-xyz/xyz-core/issues/45 ~ AKA. a PublishSubscribe Plugin
 
 ### Version 0.6.0
   - [ ] 
